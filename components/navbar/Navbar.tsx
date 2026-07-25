@@ -148,6 +148,12 @@ export default function Navbar() {
             Reviews
           </a>
           <a
+            href="/blog"
+            className="text-sm font-medium tracking-wide text-brand-text/85 hover:text-brand-text transition-colors duration-200 cursor-pointer"
+          >
+            Blog
+          </a>
+          <a
             href="/faq"
             className="text-sm font-medium tracking-wide text-brand-text/85 hover:text-brand-text transition-colors duration-200 cursor-pointer"
           >
@@ -239,6 +245,13 @@ export default function Navbar() {
                 className="text-lg font-semibold text-brand-text hover:text-brand-text/80 transition-colors duration-200"
               >
                 Reviews
+              </a>
+              <a
+                href="/blog"
+                onClick={toggleMenu}
+                className="text-lg font-semibold text-brand-text hover:text-brand-text/80 transition-colors duration-200"
+              >
+                Blog
               </a>
               <a
                 href="/faq"

@@ -18,21 +18,38 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "Mindovo | Party Games & Premium Jigsaw Puzzles",
+    default: "Mindovo | Premium Party Games & Jigsaw Puzzles India",
     template: "%s | Mindovo",
   },
-  description: siteConfig.description,
+  description:
+    "Mindovo creates premium party games, card games, and jigsaw puzzles for memorable screen-free time with family and friends. Made in India. Sold on Amazon India.",
   applicationName: "Mindovo",
   category: "Games & puzzles",
   keywords: [
     "Mindovo",
-    "party games India",
-    "jigsaw puzzles India",
-    "family games",
+    "Mindovo India",
+    "Mindovo games",
+    "Mindovo puzzles",
+    "Mindovo party games",
     "Bollywood Battle",
-    "Bollywood trivia game",
-    "card games",
+    "Bollywood battle card game",
+    "Bollywood trivia card game",
+    "Bollywood party game India",
+    "party games India",
+    "party card games India",
+    "best party games India",
+    "jigsaw puzzles India",
+    "family games India",
+    "card games India",
+    "premium jigsaw puzzle",
+    "tabletop games India",
+    "board games India",
+    "Indian party games",
+    "screen-free games",
   ],
+  authors: [{ name: "Mindovo", url: siteConfig.url }],
+  creator: "Mindovo",
+  publisher: "Mindovo",
   alternates: { canonical: "/" },
   robots: {
     index: true,
@@ -40,18 +57,20 @@ export const metadata: Metadata = {
     googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
   },
   openGraph: {
-    title: "Mindovo | Party Games & Premium Jigsaw Puzzles",
-    description: siteConfig.description,
+    title: "Mindovo | Premium Party Games & Jigsaw Puzzles India",
+    description:
+      "Mindovo creates premium party games, card games, and jigsaw puzzles for memorable screen-free time with family and friends. Made in India.",
     url: "/",
     type: "website",
     locale: "en_IN",
     siteName: "Mindovo",
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Mindovo party games and premium jigsaw puzzles" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Mindovo — Premium Party Games and Jigsaw Puzzles from India" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mindovo | Party Games & Premium Jigsaw Puzzles",
-    description: siteConfig.description,
+    title: "Mindovo | Premium Party Games & Jigsaw Puzzles India",
+    description:
+      "Mindovo creates premium party games, card games, and jigsaw puzzles for memorable screen-free time with family and friends.",
     images: ["/opengraph-image"],
   },
 };
@@ -69,7 +88,12 @@ export default function RootLayout({
       <head>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: jsonLd([organizationJsonLd, websiteJsonLd]) }}
+          dangerouslySetInnerHTML={{
+            __html: jsonLd({
+              "@context": "https://schema.org",
+              "@graph": [organizationJsonLd, websiteJsonLd],
+            }),
+          }}
         />
       </head>
       <body className="min-h-full flex flex-col font-sans bg-brand-bg text-brand-text antialiased">

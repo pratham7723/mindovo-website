@@ -7,20 +7,30 @@ import { ChevronLeft } from "lucide-react";
 import { breadcrumbJsonLd, jsonLd, productJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Bollywood Battle Party Trivia Card Game",
-  description: "Experience Bollywood Battle, the premium party card game featuring over 200 dialogue, singing, and action trivia cards. Designed for 3-10 players.",
+  title: "Bollywood Battle | Mindovo Party Trivia Card Game",
+  description: "Bollywood Battle by Mindovo — the premium party card game with 220+ dialogue, singing, and action trivia cards. For 3–12 players, ages 14+. Buy on Amazon India.",
   keywords: [
-    "Bollywood Battle Game",
-    "Bollywood Trivia Cards",
-    "Bollywood Card Game India",
-    "Party Board Games India"
+    "Bollywood Battle",
+    "Bollywood battle card game",
+    "Bollywood Battle game",
+    "Bollywood trivia card game",
+    "Bollywood party game India",
+    "best party card game India",
+    "party games India",
+    "Indian party games",
+    "Mindovo Bollywood Battle",
+    "Mindovo party game",
+    "buy Bollywood Battle India",
+    "Bollywood Battle Amazon India",
+    "party card games India",
+    "card games for friends India",
   ],
   alternates: { canonical: "/products/bollywood-battle" },
   openGraph: {
-    title: "Bollywood Battle Game | Cinematic Party Trivia Card Game",
-    description: "Experience Bollywood Battle, the premium party card game featuring over 200 dialogue, singing, and action trivia cards.",
+    title: "Bollywood Battle | Mindovo Cinematic Party Trivia Card Game",
+    description: "Bollywood Battle by Mindovo — premium party card game with 220+ trivia cards. For 3–12 players. Buy on Amazon India.",
     type: "website",
-    locale: "en_US",
+    locale: "en_IN",
     siteName: "Mindovo",
   }
 };
@@ -35,7 +45,15 @@ export default function BollywoodBattlePage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd([product, breadcrumbs]) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: jsonLd({
+            "@context": "https://schema.org",
+            "@graph": [product, breadcrumbs],
+          }),
+        }}
+      />
       <SmoothScrollProvider>
       <Navbar />
       <main className="flex-1 pt-24 bg-brand-bg">

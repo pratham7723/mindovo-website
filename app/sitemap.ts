@@ -1,5 +1,6 @@
 import { MetadataRoute } from "next";
 import { products } from "@/data/products";
+import { blogs } from "@/data/blogs";
 import { absoluteUrl } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -15,6 +16,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/products`,
+      lastModified: new Date(),
+      changeFrequency: "weekly" as const,
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/blog`,
       lastModified: new Date(),
       changeFrequency: "weekly" as const,
       priority: 0.9,
@@ -58,5 +65,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       images: [absoluteUrl(p.image)],
     }));
 
-  return [...routes, ...productRoutes];
+  // Blog post routes
+  const blogRoutes = blogs.map((post) => ({
+    url: `${baseUrl}/blog/${post.slug}`,
+    lastModified: new Date(post.updatedAt ?? post.publishedAt),
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  }));
+
+  return [...routes, ...productRoutes, ...blogRoutes];
 }
+

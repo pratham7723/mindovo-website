@@ -8,27 +8,35 @@ import { faqItems } from "@/data/faq";
 import { breadcrumbJsonLd, jsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Help & FAQ | Mindovo Tabletop Games Support",
-  description: "Find answers to frequently asked questions about Mindovo board games, jigsaw puzzles, order shipping times, and support requests.",
+  title: "Help & FAQ | Mindovo Games & Puzzles Support",
+  description:
+    "Got questions about Bollywood Battle or Mindovo Jigsaw Puzzle? Find answers about gameplay rules, shipping times, returns, and gifting options — all in one place.",
   keywords: [
     "Mindovo FAQ",
-    "Mindovo Support",
-    "Mindovo Rules",
-    "Tabletop Help India"
+    "Mindovo support",
+    "Bollywood Battle rules",
+    "Bollywood Battle card game help",
+    "how to play Bollywood Battle",
+    "Mindovo jigsaw puzzle help",
+    "party games FAQ India",
+    "Mindovo shipping India",
+    "Mindovo gifting",
+    "Mindovo returns",
   ],
   alternates: { canonical: "/faq" },
   openGraph: {
-    title: "Help & FAQ | Mindovo Tabletop Games Support",
-    description: "Find answers to frequently asked questions about Mindovo board games, jigsaw puzzles, order shipping times.",
+    title: "Help & FAQ | Mindovo Games & Puzzles Support",
+    description:
+      "Got questions about Bollywood Battle or Mindovo Jigsaw Puzzle? Find answers about gameplay, shipping, and gifting.",
     type: "website",
-    locale: "en_US",
+    locale: "en_IN",
     siteName: "Mindovo",
-  }
+  },
 };
 
 export default function FAQPage() {
   const faqJsonLd = {
-    "@context": "https://schema.org",
+    // No @context — embedded in a @graph wrapper below
     "@type": "FAQPage",
     mainEntity: faqItems.map((item) => ({
       "@type": "Question",
@@ -39,7 +47,15 @@ export default function FAQPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd([faqJsonLd, breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "FAQ", path: "/faq" }])]) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: jsonLd({
+            "@context": "https://schema.org",
+            "@graph": [faqJsonLd, breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "FAQ", path: "/faq" }])],
+          }),
+        }}
+      />
       <SmoothScrollProvider>
       <Navbar />
       <main className="flex-1 pt-24 bg-brand-bg">

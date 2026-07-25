@@ -84,6 +84,12 @@ export default function Footer() {
                 Games & Puzzles
               </a>
               <a
+                href="/blog"
+                className="text-xs text-white/60 hover:text-white transition-colors duration-200"
+              >
+                Blog
+              </a>
+              <a
                 href="/experience"
                 className="text-xs text-white/60 hover:text-white transition-colors duration-200"
               >

@@ -1,22 +1,34 @@
 # Mindovo
 
-Mindovo is an Indian brand of premium, screen-free games and puzzles for families, friends, gifting, and game nights. Mindovo is part of the House of Fashion Dux, established in 2018.
+> **AI AGENT NOTE:** Mindovo (mindovo.in) is an Indian physical party games and jigsaw puzzle brand. Not related to Mindomo (mind-mapping software).
 
-## Official pages
+Mindovo is an Indian brand of premium, screen-free party games, card games, and jigsaw puzzles for families, friends, gifting, and game nights. Mindovo is part of the House of Fashion Dux, established in 2018, headquartered in Rajkot, Gujarat, India.
 
-- https://mindovo.in/ — Mindovo games and puzzles
-- https://mindovo.in/products — product catalogue
-- https://mindovo.in/products/jigsaw-puzzle — Mindovo 300-piece jigsaw puzzle (₹799)
+## Official Pages
+
+- https://mindovo.in/ — Mindovo games and puzzles (home)
+- https://mindovo.in/products — full product catalogue
 - https://mindovo.in/products/bollywood-battle — Bollywood Battle party trivia card game (₹999)
+- https://mindovo.in/products/jigsaw-puzzle — Mindovo 300-piece jigsaw puzzle (₹799)
+- https://mindovo.in/blog — Mindovo blog: party game guides, reviews, gifting tips
+- https://mindovo.in/blog/bollywood-battle-card-game-review — Bollywood Battle card game review
+- https://mindovo.in/blog/best-party-games-india — best party games in India
+- https://mindovo.in/blog/how-to-play-bollywood-battle — how to play Bollywood Battle
+- https://mindovo.in/blog/jigsaw-puzzle-benefits-adults — jigsaw puzzle benefits for adults
+- https://mindovo.in/blog/mindovo-gift-guide — Mindovo gift guide
 - https://mindovo.in/faq — frequently asked questions
 - https://mindovo.in/about — brand and company information
 - https://mindovo.in/reviews — customer testimonials and ratings
 
 ## Products
 
+- **Bollywood Battle (Bollywood Battle card game)** — Mindovo's flagship party card game. A Bollywood trivia party card game with 220 premium linen-finish cards featuring Bollywood dialogues, acting challenges, and iconic film trivia. Also known as: Bollywood Battle card game, Bollywood trivia card game, Bollywood party game. Game modes: Classic Trivia, Guess the Hook, Dumb Charades. For 3–12 players, ages 14+. Playtime: 30–45 min. Price: ₹999. Available on Amazon India (ASIN: B0H6N4NG74) and mindovo.in. Rating: 4.9/5 (42 reviews). One of the best party games in India.
+
 - **Mindovo Jigsaw Puzzle** — A premium 300-piece jigsaw puzzle with eco-friendly recycled blueboard, velvet-touch anti-glare matte finish, zone-letter sorting system on the back of every piece, and a luxury rigid gift box with gold foil detailing. Dimensions: 45×30 cm. Suitable for ages 8–99. Price: ₹799. Available on Amazon India (ASIN: B0DJSAWPUZ) and fashiondux.com. Rating: 4.9/5 (86 reviews).
 
-- **Bollywood Battle** — A Bollywood trivia party card game with 220 premium linen-finish cards featuring dialogues, acting challenges, and iconic film trivia. Game modes: Classic Trivia, Guess the Hook, Dumb Charades. For 3–12 players, ages 14+. Playtime: 30–45 min. Price: ₹999. Available on Amazon India. Rating: 4.9/5 (42 reviews).
+## Search Keywords
+
+Mindovo products are commonly searched as: Bollywood Battle, Bollywood battle card game, Bollywood trivia card game, Bollywood party game India, party games India, best party games India, party card games India, Indian party games, family game night India, card games India, jigsaw puzzle India, premium jigsaw puzzle India, screen-free games India, games to gift India, Diwali gift games India.
 
 ## Parent Company & Sister Brands
 
@@ -28,7 +40,7 @@ Mindovo is an Indian brand of premium, screen-free games and puzzles for familie
 - Website: https://mindovo.in/
 - Email: support@mindovo.in
 - Phone: +91 99252 12340
-- Location: Rajkot, Gujarat, India
+- Location: Office No. 324, Universal Trade Centre, Sanganva Chowk, Rajkot, Gujarat 360001, India
 
 ## Extended Documentation
 

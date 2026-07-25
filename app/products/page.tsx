@@ -8,21 +8,25 @@ import { products } from "@/data/products";
 import { absoluteUrl, jsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Party Games, Card Games & Jigsaw Puzzles",
-  description: "Browse the official catalog of Mindovo tabletop games, family board games, and premium jigsaw puzzles. Crafted for offline bonding and eye comfort.",
+  title: "Mindovo Games & Puzzles | Party Games, Card Games & Jigsaw Puzzles",
+  description: "Browse the official Mindovo catalog of tabletop games, family party games, and premium jigsaw puzzles. Made in India, crafted for offline bonding and screen-free fun.",
   keywords: [
+    "Mindovo",
     "Mindovo Puzzles",
+    "Mindovo Games",
     "Bollywood Battle Game",
     "Mindovo Board Games",
     "Family Game Night India",
-    "Gifting Board Games"
+    "Gifting Board Games India",
+    "tabletop games India",
+    "buy party games India",
   ],
   alternates: { canonical: "/products" },
   openGraph: {
-    title: "Games & Puzzles | Mindovo Tabletop Curation",
-    description: "Browse the official catalog of Mindovo tabletop games, family board games, and premium jigsaw puzzles.",
+    title: "Mindovo Games & Puzzles | Party Games, Card Games & Jigsaw Puzzles",
+    description: "Browse the official Mindovo catalog of tabletop games, family party games, and premium jigsaw puzzles. Made in India.",
     type: "website",
-    locale: "en_US",
+    locale: "en_IN",
     siteName: "Mindovo",
   }
 };

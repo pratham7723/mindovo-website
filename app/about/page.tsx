@@ -5,23 +5,26 @@ import SmoothScrollProvider from "@/components/ui/SmoothScrollProvider";
 import { ArrowUpRight, ShieldCheck, Heart, Sparkles, Star, ToyBrick, Quote } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "About Us | Mindovo & The House of Fashion Dux",
-  description: "Learn about Mindovo's premium puzzles and games, our parent company Fashion Dux (eyewear seller trusted by 100k+ customers), and sister brand OTTAVO.",
+  title: "About Mindovo | Premium Indian Games & Puzzles Brand",
+  description: "Mindovo is an Indian brand of premium party games, card games, and jigsaw puzzles from the House of Fashion Dux, headquartered in Rajkot, Gujarat. Learn about our story, products, and parent company Fashion Dux.",
   keywords: [
+    "Mindovo",
     "Mindovo About Us",
+    "Mindovo India",
+    "Mindovo games brand",
     "Fashion Dux",
     "OTTAVO Guardian Bells",
-    "OTTAVO Keychains",
-    "Premium Jigsaw Puzzles",
-    "Spectacles India",
-    "Amazon Best Sellers"
+    "Premium Jigsaw Puzzles India",
+    "Indian games brand",
+    "Rajkot Gujarat games",
+    "Amazon Best Sellers India"
   ],
   alternates: { canonical: "/about" },
   openGraph: {
-    title: "About Us | Mindovo & The House of Fashion Dux",
-    description: "Learn about Mindovo's premium puzzles and games, our parent company Fashion Dux, and sister brand OTTAVO.",
+    title: "About Mindovo | Premium Indian Games & Puzzles Brand",
+    description: "Mindovo is an Indian brand of premium party games, card games, and jigsaw puzzles from the House of Fashion Dux, headquartered in Rajkot, Gujarat.",
     type: "website",
-    locale: "en_US",
+    locale: "en_IN",
     siteName: "Mindovo",
   }
 };

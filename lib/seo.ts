@@ -23,12 +23,21 @@ export function jsonLd(value: unknown) {
 }
 
 export const organizationJsonLd = {
-  "@context": "https://schema.org",
+  // No @context here — this object is always embedded in a @graph wrapper
   "@type": ["Organization", "LocalBusiness"],
   "@id": `${siteConfig.url}/#organization`,
-  name: siteConfig.name,
+  name: "Mindovo",
+  // Explicit spelling to help Google distinguish Mindovo from unrelated brand Mindomo
+  legalName: "Mindovo (House of Fashion Dux)",
+  alternateName: ["Mindovo Games", "Mindovo India", "Mindovo Puzzles"],
+  disambiguatingDescription:
+    "Mindovo is an Indian brand of premium physical party games, card games, and jigsaw puzzles — not to be confused with Mindomo, a mind-mapping software. Mindovo is headquartered in Rajkot, Gujarat, India and sold on Amazon India.",
   url: siteConfig.url,
-  logo: absoluteUrl("/mindovo.svg"),
+  logo: {
+    "@type": "ImageObject",
+    url: absoluteUrl("/mindovo.svg"),
+    caption: "Mindovo logo",
+  },
   image: absoluteUrl("/lifestyle-assembling.png"),
   description: siteConfig.description,
   email: siteConfig.email,
@@ -42,18 +51,60 @@ export const organizationJsonLd = {
     postalCode: "360001",
     addressCountry: "IN",
   },
-  knowsAbout: ["party games", "card games", "jigsaw puzzles", "family games"],
+  areaServed: "IN",
+  knowsAbout: [
+    "party games",
+    "party games India",
+    "card games",
+    "card games India",
+    "jigsaw puzzles",
+    "family games",
+    "tabletop games",
+    "board games India",
+    "Bollywood Battle",
+    "Bollywood Battle card game",
+    "Bollywood trivia card game",
+    "Bollywood party game",
+    "premium jigsaw puzzle",
+    "screen-free family entertainment",
+    "Indian party games",
+  ],
+  // Brand verification signals across platforms
+  sameAs: [
+    "https://www.amazon.in/s?k=mindovo",
+    "https://www.amazon.in/dp/B0DJSAWPUZ",
+    "https://www.amazon.in/mindovo-Bollywood-Parties-Fast-Paced-Guessing/dp/B0H6N4NG74",
+    "https://fashiondux.com",
+  ],
+  foundingDate: "2018",
+  parentOrganization: {
+    "@type": "Organization",
+    name: "Fashion Dux",
+    url: "https://fashiondux.com",
+  },
 };
 
 export const websiteJsonLd = {
-  "@context": "https://schema.org",
+  // No @context here — this object is always embedded in a @graph wrapper
   "@type": "WebSite",
   "@id": `${siteConfig.url}/#website`,
   url: siteConfig.url,
-  name: siteConfig.name,
+  name: "Mindovo",
+  // Explicit alternate name to reinforce brand identity vs. Mindomo
+  alternateName: ["Mindovo India", "Mindovo Games & Puzzles"],
   description: siteConfig.description,
+  inLanguage: "en-IN",
   publisher: {
     "@id": `${siteConfig.url}/#organization`,
+  },
+  // SearchAction helps Google confirm canonical site identity
+  potentialAction: {
+    "@type": "SearchAction",
+    target: {
+      "@type": "EntryPoint",
+      urlTemplate: `${siteConfig.url}/products?q={search_term_string}`,
+    },
+    "query-input": "required name=search_term_string",
   },
 };
 
@@ -108,7 +159,7 @@ export function productJsonLd(slug: string) {
   const reviewCount = PRODUCT_REVIEW_COUNTS[slug] ?? "10";
 
   return {
-    "@context": "https://schema.org",
+    // No @context — always embedded in a @graph wrapper
     "@type": "Product",
     "@id": `${absoluteUrl(product.websiteUrl)}#product`,
     name: product.name,
@@ -158,7 +209,7 @@ export function breadcrumbJsonLd(
   items: Array<{ name: string; path: string }>,
 ) {
   return {
-    "@context": "https://schema.org",
+    // No @context — always embedded in a @graph wrapper
     "@type": "BreadcrumbList",
     itemListElement: items.map((item, index) => ({
       "@type": "ListItem",

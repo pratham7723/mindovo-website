@@ -8,20 +8,24 @@ import { ChevronLeft } from "lucide-react";
 import { breadcrumbJsonLd, jsonLd, productJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "300-Piece Jigsaw Puzzle",
-  description: "Explore the premium Mindovo 300-piece Jigsaw Puzzle. Velvet-matte anti-glare coatings, rigid packaging, and robust eco-friendly blueboard pieces.",
+  title: "Mindovo 300-Piece Jigsaw Puzzle | Premium Anti-Glare Puzzle India",
+  description: "The Mindovo 300-Piece Jigsaw Puzzle — velvet-matte anti-glare coating, eco-friendly recycled blueboard, zone-letter sorting, and a luxury gold-foil gift box. Buy on Amazon India.",
   keywords: [
     "Mindovo Jigsaw Puzzle",
+    "Mindovo 300 piece puzzle",
     "300 Piece Puzzle India",
     "Eco Friendly Jigsaw Puzzle",
-    "Anti Glare Board Games"
+    "Anti Glare Puzzle India",
+    "premium jigsaw puzzle India",
+    "gift jigsaw puzzle India",
+    "buy jigsaw puzzle India",
   ],
   alternates: { canonical: "/products/jigsaw-puzzle" },
   openGraph: {
-    title: "Mindovo Jigsaw Puzzle | Premium 300-Piece Tabletop Puzzle",
-    description: "Explore the premium Mindovo 300-piece Jigsaw Puzzle. Velvet-matte anti-glare coatings, rigid packaging.",
+    title: "Mindovo 300-Piece Jigsaw Puzzle | Premium Tabletop Puzzle India",
+    description: "The Mindovo 300-Piece Jigsaw Puzzle — velvet-matte anti-glare, eco-friendly blueboard, luxury gift box. Buy on Amazon India.",
     type: "website",
-    locale: "en_US",
+    locale: "en_IN",
     siteName: "Mindovo",
   }
 };
@@ -36,7 +40,15 @@ export default function JigsawPuzzlePage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd([product, breadcrumbs]) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: jsonLd({
+            "@context": "https://schema.org",
+            "@graph": [product, breadcrumbs],
+          }),
+        }}
+      />
       <SmoothScrollProvider>
       <Navbar />
       <main className="flex-1 pt-24 bg-brand-bg">
