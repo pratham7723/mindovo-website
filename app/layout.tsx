@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: "%s | Mindovo",
   },
   description:
-    "Mindovo creates premium party games, card games, and jigsaw puzzles for memorable screen-free time with family and friends. Made in India. Sold on Amazon India.",
+    "Mindovo creates premium party games, card games, and jigsaw puzzles for memorable screen-free time with family and friends. Made in India. Shop direct at mindovo.in.",
   applicationName: "Mindovo",
   category: "Games & puzzles",
   keywords: [
@@ -83,9 +83,16 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`${outfit.variable} ${plusJakartaSans.variable} h-full antialiased`}
     >
       <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              'try{if(sessionStorage.getItem("mindovoIntroSeen"))document.documentElement.dataset.introSeen="1"}catch(e){}',
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

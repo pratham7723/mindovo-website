@@ -10,7 +10,7 @@ import { breadcrumbJsonLd, jsonLd, siteConfig } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Reviews & Ratings | What Customers Say About Mindovo",
   description:
-    "Read verified customer reviews for Bollywood Battle card game and Mindovo Jigsaw Puzzle. Rated 4.9/5 by Indian families, party hosts, and gift-givers on Amazon India.",
+    "Read verified customer reviews for Bollywood Battle card game and Mindovo Jigsaw Puzzle. Rated 4.9/5 by Indian families, party hosts, and gift-givers.",
   keywords: [
     "Mindovo reviews",
     "Mindovo ratings",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     "Bollywood Battle card game review",
     "Mindovo jigsaw puzzle reviews",
     "party games India reviews",
-    "Mindovo Amazon reviews",
+    "Mindovo verified reviews",
     "best party game India",
   ],
   alternates: { canonical: "/reviews" },

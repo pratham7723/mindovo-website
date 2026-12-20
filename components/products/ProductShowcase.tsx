@@ -1,8 +1,11 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useRef } from "react";
+import Link from "next/link";
+import Image from "next/image";
 import { products, Product } from "@/data/products";
-import { ArrowUpRight, ShoppingBag } from "lucide-react";
+import ShopifyBuyButton from "@/components/shop/ShopifyBuyButton";
+import { ArrowUpRight } from "lucide-react";
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import { useRouter } from "next/navigation";
 
@@ -89,42 +92,25 @@ function ProductCard({ product }: { product: Product }) {
         </a>
       </div>
 
-      {/* Center Art/Visual Representation (Parallax mesh mock) */}
+      {/* Center Product Photo (Parallax) */}
       <motion.div
         style={{
           x: innerX,
           y: innerY,
           transform: "translateZ(50px)",
         }}
-        className="w-full h-40 md:h-52 relative flex items-center justify-center z-10 my-4"
+        className="w-full h-48 md:h-56 relative flex items-center justify-center z-10 my-4"
       >
-        {/* Mock Product Box Shape */}
-        <div className={`w-32 md:w-36 h-44 md:h-48 rounded-2xl relative shadow-xl transform rotate-3 overflow-hidden border border-white/20`}>
-          {/* Accent Color Background */}
-          <div className={`absolute inset-0 ${product.accentColor} opacity-95`} />
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.2)_0%,transparent_80%)]" />
-          
-          {/* Inner Content Graphic */}
-          <div className="absolute inset-2 bg-white rounded-lg flex flex-col justify-between p-3 select-none border border-brand-text/5">
-            <span className="text-[8px] font-display tracking-[0.2em] font-black text-brand-text/50 uppercase">
-              Mindovo
-            </span>
-            <div className="flex flex-col">
-              <span className="text-sm font-display font-black leading-tight text-brand-text tracking-tight">
-                {product.name.split(" ").slice(1).join(" ") || product.name}
-              </span>
-              <span className="text-[7px] text-brand-text/75 mt-1 font-sans font-medium line-clamp-2">
-                {product.tagline}
-              </span>
-            </div>
-            {/* Tiny gold trim */}
-            <div className="w-full h-[1px] bg-[#CA8A04] opacity-40" />
-          </div>
+        <div className="relative w-full h-full rounded-2xl overflow-hidden bg-brand-bg/50 border border-brand-text/5 shadow-sm">
+          <Image
+            src={product.image}
+            alt={product.name}
+            fill
+            sizes="(max-width: 768px) 100vw, 50vw"
+            className="object-contain p-3 transition-transform duration-500 group-hover:scale-105"
+            unoptimized
+          />
         </div>
-
-        {/* Floating cards / puzzle pieces representation around box */}
-        <div className="absolute top-4 left-6 w-8 h-8 rounded bg-white/10 backdrop-blur border border-white/20 shadow-md rotate-12 animate-float pointer-events-none" />
-        <div className="absolute bottom-6 right-8 w-10 h-10 rounded-full bg-[#CA8A04]/10 backdrop-blur border border-white/20 shadow-md -rotate-12 animate-float pointer-events-none [animation-delay:1.5s]" />
       </motion.div>
 
       {/* Bottom Info Row */}
@@ -152,25 +138,19 @@ function ProductCard({ product }: { product: Product }) {
 
         {/* CTA Actions */}
         <div className="flex gap-2.5 mt-2 z-10" style={{ transform: "translateZ(30px)" }}>
-          <a
-            href={product.directStoreUrl || "https://fashiondux.com"}
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            href={product.websiteUrl}
             onClick={(e) => e.stopPropagation()}
             className="flex-1 text-center font-display text-[9px] md:text-[10px] font-black tracking-widest uppercase border border-brand-text/10 hover:border-brand-text/60 hover:bg-brand-text/5 text-brand-text py-3 rounded-xl transition-all duration-300 cursor-pointer"
           >
-            Our Website
-          </a>
-          <a
-            href={product.amazonUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={(e) => e.stopPropagation()}
+            View Details
+          </Link>
+          <ShopifyBuyButton
+            variantId={product.shopifyVariantId}
+            label="Buy Now"
+            loadingLabel="Checkout..."
             className={`flex-1 inline-flex items-center justify-center gap-1.5 ${product.accentColor} ${product.hoverAccentColor} text-white font-display text-[9px] md:text-[10px] font-black tracking-widest uppercase py-3 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg cursor-pointer`}
-          >
-            <ShoppingBag className="w-3.5 h-3.5" />
-            <span>Amazon</span>
-          </a>
+          />
         </div>
       </div>
     </motion.div>

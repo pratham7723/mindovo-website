@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Navbar from "@/components/navbar/Navbar";
 import Footer from "@/components/footer/Footer";
 import SmoothScrollProvider from "@/components/ui/SmoothScrollProvider";
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
     "Premium Jigsaw Puzzles India",
     "Indian games brand",
     "Rajkot Gujarat games",
-    "Amazon Best Sellers India"
+    "Screen-Free Games India"
   ],
   alternates: { canonical: "/about" },
   openGraph: {
@@ -34,7 +35,7 @@ export default function AboutPage() {
     { emoji: "🧩", title: "Premium Materials", text: "Thick rigid blueboard and velvet-matte coatings" },
     { emoji: "🎨", title: "Unique Artwork", text: "Custom illustrations designed to captivate" },
     { emoji: "🎁", title: "Gift-Ready Box", text: "Luxury stamped packaging ideal for sharing" },
-    { emoji: "⭐", title: "Customer Trust", text: "Over 100,000 satisfied shoppers on Amazon" },
+    { emoji: "⭐", title: "Customer Trust", text: "Over 100,000 satisfied shoppers across India" },
     { emoji: "🏆", title: "Parent Heritage", text: "Backed by the House of Fashion Dux & OTTAVO" },
     { emoji: "👨‍👩‍👧‍👦", title: "Offline Connection", text: "Designed for screen-free family memories" },
   ];
@@ -59,7 +60,7 @@ export default function AboutPage() {
         {
           "@type": "Brand",
           "name": "OTTAVO",
-          "description": "Leading seller of premium Guardian bells and keychains on Amazon."
+          "description": "Leading brand of premium Guardian bells and keychains in India."
         }
       ]
     }
@@ -205,11 +206,11 @@ export default function AboutPage() {
                 </h2>
 
                 <p className="text-sm md:text-base text-brand-text/90 leading-relaxed font-sans">
-                  Mindovo is backed by the standards, quality, and shipping infrastructure of <strong>Fashion Dux</strong>, founded in 2018. Over the years, Fashion Dux has rapidly established itself as a premier destination for stylish eyewear, trusted by more than 100,000 customers on Amazon for premium sunglasses, spectacles, lenses, and frames across India.
+                  Mindovo is backed by the standards, quality, and shipping infrastructure of <strong>Fashion Dux</strong>, founded in 2018. Over the years, Fashion Dux has rapidly established itself as a premier destination for stylish eyewear, trusted by more than 100,000 customers across India for premium sunglasses, spectacles, lenses, and frames.
                 </p>
 
                 <p className="text-sm md:text-base text-brand-text/90 leading-relaxed font-sans">
-                  Alongside eyewear, the House of Fashion Dux also brings you <strong>OTTAVO</strong>—a market-leading seller of premium Guardian bells and keychains on Amazon, celebrated for its craftsmanship and durability. Together, we bring a legacy of trust and quality to every product we create.
+                  Alongside eyewear, the House of Fashion Dux also brings you <strong>OTTAVO</strong>—a market-leading brand of premium Guardian bells and keychains, celebrated for its craftsmanship and durability. Together, we bring a legacy of trust and quality to every product we create.
                 </p>
 
                 {/* Metrics Highlight */}
@@ -223,8 +224,8 @@ export default function AboutPage() {
                     <span className="text-[9px] font-display font-bold uppercase tracking-wider text-brand-text/70 block mt-0.5">Eyewear Buyers</span>
                   </div>
                   <div>
-                    <span className="block text-2xl font-display font-black text-puzzle-green">Top Seller</span>
-                    <span className="text-[9px] font-display font-bold uppercase tracking-wider text-brand-text/70 block mt-0.5">Amazon Ratings</span>
+                    <span className="block text-2xl font-display font-black text-puzzle-green">4.9/5</span>
+                    <span className="text-[9px] font-display font-bold uppercase tracking-wider text-brand-text/70 block mt-0.5">Customer Rating</span>
                   </div>
                 </div>
               </div>
@@ -267,16 +268,14 @@ export default function AboutPage() {
                   <ArrowUpRight className="w-4 h-4" />
                 </a>
 
-                <a
-                  id="btn-amazon-ottavo"
-                  href="https://www.amazon.in"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  id="btn-shop-mindovo"
+                  href="/products"
                   className="magnetic-target inline-flex items-center justify-center gap-2 border border-white/20 hover:border-white/60 bg-transparent text-white hover:bg-white/5 font-display text-xs font-black tracking-widest uppercase px-6 py-4 rounded-xl transition-all duration-300 hover:scale-105 cursor-pointer text-center"
                 >
-                  <span>Shop OTTAVO on Amazon</span>
+                  <span>Shop Mindovo Games</span>
                   <ArrowUpRight className="w-4 h-4" />
-                </a>
+                </Link>
               </div>
             </div>
 

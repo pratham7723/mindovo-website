@@ -550,9 +550,7 @@ export default function InteractiveGameZone({ defaultTab = "jigsaw", hideTabs = 
               {/* Action Buttons */}
               <div className="flex flex-col gap-3">
                 <a
-                  href="https://fashiondux.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="/products"
                   className="w-full inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-600 text-white font-display text-xs font-black tracking-widest uppercase py-4 rounded-full transition-all duration-300 shadow hover:shadow-lg hover:scale-102 cursor-pointer"
                 >
                   <span>Use Coupon on Store</span>

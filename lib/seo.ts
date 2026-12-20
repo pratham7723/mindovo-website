@@ -31,7 +31,7 @@ export const organizationJsonLd = {
   legalName: "Mindovo (House of Fashion Dux)",
   alternateName: ["Mindovo Games", "Mindovo India", "Mindovo Puzzles"],
   disambiguatingDescription:
-    "Mindovo is an Indian brand of premium physical party games, card games, and jigsaw puzzles — not to be confused with Mindomo, a mind-mapping software. Mindovo is headquartered in Rajkot, Gujarat, India and sold on Amazon India.",
+    "Mindovo is an Indian brand of premium physical party games, card games, and jigsaw puzzles — not to be confused with Mindomo, a mind-mapping software. Mindovo is headquartered in Rajkot, Gujarat, India and sold directly at mindovo.in.",
   url: siteConfig.url,
   logo: {
     "@type": "ImageObject",
@@ -71,9 +71,7 @@ export const organizationJsonLd = {
   ],
   // Brand verification signals across platforms
   sameAs: [
-    "https://www.amazon.in/s?k=mindovo",
-    "https://www.amazon.in/dp/B0DJSAWPUZ",
-    "https://www.amazon.in/mindovo-Bollywood-Parties-Fast-Paced-Guessing/dp/B0H6N4NG74",
+    "https://mindovo.in/products",
     "https://fashiondux.com",
   ],
   foundingDate: "2018",
@@ -111,7 +109,7 @@ export const websiteJsonLd = {
 // Per-product pricing (INR)
 const PRODUCT_PRICES: Record<string, number> = {
   "bollywood-battle": 999.0,
-  "jigsaw-puzzle": 799.0,
+  "jigsaw-puzzle": 699.0,
 };
 
 // Per-product review counts (verified)
@@ -201,7 +199,6 @@ export function productJsonLd(slug: string) {
       },
       review: reviews,
     }),
-    sameAs: product.amazonUrl,
   };
 }
 

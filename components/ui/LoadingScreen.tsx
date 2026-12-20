@@ -31,6 +31,17 @@ export default function LoadingScreen({ onComplete }: LoadingScreenProps) {
       return;
     }
 
+    // Play the intro once per browser session; the inline script in
+    // app/layout.tsx hides the overlay before paint on repeat visits.
+    if (document.documentElement.dataset.introSeen) {
+      containerRef.current.style.display = "none";
+      onComplete();
+      return;
+    }
+    try {
+      sessionStorage.setItem("mindovoIntroSeen", "1");
+    } catch {}
+
     const tl = gsap.timeline({
       onComplete: () => {
         setIsDone(true);
@@ -174,12 +185,12 @@ export default function LoadingScreen({ onComplete }: LoadingScreenProps) {
     );
 
     // 6. Hold logo for readability
-    tl.to({}, { duration: 1.1 });
+    tl.to({}, { duration: 0.45 });
 
     // 7. Curtain exit: Slide up the entire black screen
     tl.to(containerRef.current, {
       yPercent: -100,
-      duration: 0.8,
+      duration: 0.6,
       ease: "power3.inOut",
     });
 
@@ -247,7 +258,7 @@ export default function LoadingScreen({ onComplete }: LoadingScreenProps) {
   return (
     <div
       ref={containerRef}
-      className="fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-[#0C0A09]"
+      className="[html[data-intro-seen]_&]:hidden fixed inset-0 z-[9999] flex flex-col items-center justify-center bg-[#0C0A09]"
     >
       {/* Visual Canvas Center Group */}
       <div className="relative flex items-center justify-center w-64 h-32">

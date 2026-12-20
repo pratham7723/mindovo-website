@@ -8,7 +8,7 @@ export default function WhyMindovo() {
     { emoji: "🧩", text: "Premium-quality puzzle pieces with precise cutting" },
     { emoji: "🎨", text: "Unique and engaging artwork designed to captivate" },
     { emoji: "🎁", text: "Beautiful gift-ready packaging" },
-    { emoji: "⭐", text: "Trusted by over 100,000 customers on Amazon" },
+    { emoji: "⭐", text: "Trusted by over 100,000 customers across India" },
     { emoji: "🏆", text: "Backed by the House of Fashion Dux & OTTAVO" },
     { emoji: "👨‍👩‍👧‍👦", text: "Designed for screen-free family connection" },
   ];
@@ -49,10 +49,10 @@ export default function WhyMindovo() {
                 <strong>Mindovo</strong> was born from a passion for meaningful play and thoughtful design. We create puzzles and games that bring together creativity, quality, and screen-free bonding, ensuring that every puzzle is precision-cut from premium thick board materials with a non-glare velvet-matte finish.
               </p>
               <p>
-                Our roots go back to our parent company, <strong>Fashion Dux</strong>, founded in 2018. Over the years, Fashion Dux has rapidly established itself as a premier destination for stylish eyewear, trusted by more than 100,000 customers on Amazon for premium sunglasses, spectacles, lenses, and frames across India.
+                Our roots go back to our parent company, <strong>Fashion Dux</strong>, founded in 2018. Over the years, Fashion Dux has rapidly established itself as a premier destination for stylish eyewear, trusted by more than 100,000 customers across India for premium sunglasses, spectacles, lenses, and frames.
               </p>
               <p>
-                Alongside eyewear, the House of Fashion Dux also brings you <strong>OTTAVO</strong>—a market-leading seller of premium Guardian bells and keychains on Amazon, celebrated for its craftsmanship and durability. Together, we bring a legacy of trust and quality to every product we create.
+                Alongside eyewear, the House of Fashion Dux also brings you <strong>OTTAVO</strong>—a market-leading brand of premium Guardian bells and keychains, celebrated for its craftsmanship and durability. Together, we bring a legacy of trust and quality to every product we create.
               </p>
             </div>
           </div>

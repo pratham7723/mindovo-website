@@ -1,28 +1,12 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import dynamic from "next/dynamic";
-import { products } from "@/data/products";
+import Link from "next/link";
 import { ArrowDown, ShoppingBag } from "lucide-react";
 import { motion } from "framer-motion";
-
-// Dynamically import Three.js canvas to avoid SSR errors
-const HeroCanvas = dynamic(() => import("../three/HeroCanvas"), {
-  ssr: false,
-  loading: () => (
-    <div className="w-full h-full flex items-center justify-center min-h-[450px] md:min-h-[600px]">
-      <div className="flex flex-col items-center gap-4">
-        <div className="w-10 h-10 border-2 border-brand-text/10 border-t-brand-text rounded-full animate-spin" />
-        <span className="text-xs font-display tracking-widest text-brand-text/60 uppercase">
-          Loading 3D Experience
-        </span>
-      </div>
-    </div>
-  ),
-});
+import HeroGameScene from "./HeroGameScene";
 
 export default function Hero() {
-  const activeProducts = products.filter((p) => p.isPublished);
   const [shouldAnimate, setShouldAnimate] = useState(true);
 
   useEffect(() => {
@@ -84,7 +68,7 @@ export default function Hero() {
           >
             <span className="w-2 h-2 rounded-full bg-puzzle-green animate-ping" />
             <span className="text-xs font-display font-black tracking-[0.3em] uppercase text-brand-text/75">
-              Introducing Premium Entertainment
+              Jigsaw Puzzles · Party Card Games
             </span>
           </motion.div>
 
@@ -126,30 +110,22 @@ export default function Hero() {
               Explore Products
             </a>
 
-            <a
-              href={activeProducts[0]?.amazonUrl || "#"}
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/products"
               className="magnetic-target w-full sm:w-auto inline-flex items-center justify-center gap-2 border-2 border-brand-text/10 hover:border-brand-text/90 bg-transparent text-brand-text font-display text-xs font-black tracking-widest uppercase px-8 py-4.5 rounded-full transition-all duration-300 hover:bg-brand-text/5 cursor-pointer"
-              data-cursor-hint="Amazon"
+              data-cursor-hint="Shop"
             >
               <ShoppingBag className="w-4 h-4" />
               <span>Buy Now</span>
-            </a>
+            </Link>
           </motion.div>
         </motion.div>
 
-        {/* Right Column: Dynamic 3D Canvas */}
-        <div className="lg:col-span-5 w-full h-[450px] md:h-[600px] relative pointer-events-none">
-          <motion.div
-            key={shouldAnimate ? "anim-canvas" : "static-canvas"}
-            initial={shouldAnimate ? { opacity: 0, scale: 0.95 } : { opacity: 1, scale: 1 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 1, delay: 0.6, ease: "easeOut" }}
-            className="absolute -inset-x-16 -inset-y-12 md:-inset-x-28 md:-inset-y-20 lg:-inset-x-36 lg:-inset-y-24"
-          >
-            <HeroCanvas />
-          </motion.div>
+        {/* Right Column: jigsaw + card game scene (CSS 3D, no WebGL) */}
+        <div className="lg:col-span-5 w-full h-[420px] md:h-[540px] relative pointer-events-none">
+          <div className="absolute inset-0 lg:-inset-x-10">
+            <HeroGameScene />
+          </div>
         </div>
       </div>
 

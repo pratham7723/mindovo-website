@@ -1,7 +1,9 @@
 "use client";
 
+import Link from "next/link";
 import { products } from "@/data/products";
-import { ArrowUpRight, ShoppingBag, Mail } from "lucide-react";
+import ShopifyBuyButton from "@/components/shop/ShopifyBuyButton";
+import { Mail } from "lucide-react";
 
 export default function FinalCTA() {
   const activeProducts = products.filter((p) => p.isPublished);
@@ -18,7 +20,6 @@ export default function FinalCTA() {
       <div className="absolute top-1/2 right-0 -translate-y-1/2 w-96 h-96 bg-puzzle-red/5 rounded-full blur-[100px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-6 md:px-8 relative z-10 text-center">
-        
         {/* Core Tag */}
         <span className="text-[10px] font-display font-black tracking-[0.45em] text-puzzle-orange uppercase">
           Unplug & Engage
@@ -31,12 +32,12 @@ export default function FinalCTA() {
 
         {/* Subhead */}
         <p className="text-base md:text-lg text-brand-text/85 max-w-xl mx-auto mt-4 leading-relaxed">
-          Order a flagship box today and bring family and friends together for unforgettable offline challenges.
+          Order a flagship box today and bring family and friends together for
+          unforgettable offline challenges.
         </p>
 
         {/* Conversion Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto mt-16 text-left">
-          
           {/* Puzzle Purchase Card */}
           {puzzle && (
             <div className="bg-white p-8 md:p-10 rounded-3xl border border-brand-text/5 shadow-md flex flex-col justify-between overflow-hidden relative group">
@@ -48,28 +49,24 @@ export default function FinalCTA() {
                   Mindovo Jigsaw Puzzle
                 </h3>
                 <p className="text-xs text-brand-text/85 mt-2 leading-relaxed">
-                  300 pieces, glare-free velvet coating, thick blueboard, and a luxury rigid box layout.
+                  300 pieces, glare-free velvet coating, thick blueboard, and a
+                  luxury rigid box layout.
                 </p>
               </div>
 
               <div className="mt-8 flex flex-col sm:flex-row gap-3">
-                <a
-                  href={puzzle.amazonUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <ShopifyBuyButton
+                  variantId={puzzle.shopifyVariantId}
+                  label="Buy Now"
+                  loadingLabel="Redirecting..."
                   className="flex-1 inline-flex items-center justify-center gap-1.5 bg-puzzle-blue hover:bg-blue-900 text-white font-display text-xs font-black tracking-widest uppercase py-4 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg cursor-pointer"
-                >
-                  <ShoppingBag className="w-4 h-4" />
-                  <span>Buy on Amazon</span>
-                </a>
-                <a
-                  href={puzzle.directStoreUrl || "https://fashiondux.com"}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                />
+                <Link
+                  href={puzzle.websiteUrl}
                   className="flex-1 inline-flex items-center justify-center gap-1.5 border border-puzzle-blue/20 hover:border-puzzle-blue/60 bg-transparent text-puzzle-blue hover:bg-puzzle-blue/5 font-display text-xs font-black tracking-widest uppercase py-4 rounded-xl transition-all duration-300 cursor-pointer text-center"
                 >
-                  <span>Our Website</span>
-                </a>
+                  <span>View Details</span>
+                </Link>
               </div>
             </div>
           )}
@@ -85,32 +82,27 @@ export default function FinalCTA() {
                   Bollywood Battle Game
                 </h3>
                 <p className="text-xs text-brand-text/85 mt-2 leading-relaxed">
-                  200+ cards with dialogue quizzes, singing mimics, action penalties, and a cinematically stamped layout.
+                  200+ cards with dialogue quizzes, singing mimics, action
+                  penalties, and a cinematically stamped layout.
                 </p>
               </div>
 
               <div className="mt-8 flex flex-col sm:flex-row gap-3">
-                <a
-                  href={game.amazonUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <ShopifyBuyButton
+                  variantId={game.shopifyVariantId}
+                  label="Buy Now"
+                  loadingLabel="Redirecting..."
                   className="flex-1 inline-flex items-center justify-center gap-1.5 bg-puzzle-red hover:bg-red-950 text-white font-display text-xs font-black tracking-widest uppercase py-4 rounded-xl transition-all duration-300 shadow-md hover:shadow-lg cursor-pointer"
-                >
-                  <ShoppingBag className="w-4 h-4" />
-                  <span>Buy on Amazon</span>
-                </a>
-                <a
-                  href={game.directStoreUrl || "https://fashiondux.com"}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                />
+                <Link
+                  href={game.websiteUrl}
                   className="flex-1 inline-flex items-center justify-center gap-1.5 border border-puzzle-red/20 hover:border-puzzle-red/60 bg-transparent text-puzzle-red hover:bg-puzzle-red/5 font-display text-xs font-black tracking-widest uppercase py-4 rounded-xl transition-all duration-300 cursor-pointer text-center"
                 >
-                  <span>Our Website</span>
-                </a>
+                  <span>View Details</span>
+                </Link>
               </div>
             </div>
           )}
-
         </div>
 
         {/* General Contact trigger */}
@@ -123,7 +115,6 @@ export default function FinalCTA() {
             <span>Have queries? Contact support@mindovo.in</span>
           </a>
         </div>
-
       </div>
     </section>
   );

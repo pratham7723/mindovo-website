@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { Sparkles, Gift, Heart, ArrowUpRight } from "lucide-react";
 import { products } from "@/data/products";
 import { motion } from "framer-motion";
@@ -47,26 +48,22 @@ export default function GiftingSection() {
 
             {/* CTAs */}
             <div className="flex flex-col sm:flex-row gap-4">
-              <a
-                href={activeProducts[0]?.amazonUrl || "#"}
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                href={activeProducts[0]?.websiteUrl || "/products/jigsaw-puzzle"}
                 className="magnetic-target inline-flex items-center justify-center gap-1.5 bg-brand-text text-brand-bg font-display text-xs font-black tracking-widest uppercase px-8 py-4.5 rounded-full transition-all duration-300 shadow-md hover:shadow-xl hover:scale-105 cursor-pointer"
-                data-cursor-hint="Amazon"
+                data-cursor-hint="Shop"
               >
                 <span>Gift A Puzzle</span>
                 <ArrowUpRight className="w-4 h-4" />
-              </a>
-              <a
-                href={activeProducts[1]?.amazonUrl || "#"}
-                target="_blank"
-                rel="noopener noreferrer"
+              </Link>
+              <Link
+                href={activeProducts[1]?.websiteUrl || "/products/bollywood-battle"}
                 className="magnetic-target inline-flex items-center justify-center gap-1.5 border-2 border-brand-text/10 hover:border-brand-text bg-transparent text-brand-text font-display text-xs font-black tracking-widest uppercase px-8 py-4.5 rounded-full transition-all duration-300 hover:bg-brand-text/5 cursor-pointer"
-                data-cursor-hint="Amazon"
+                data-cursor-hint="Shop"
               >
                 <span>Gift Bollywood Battle</span>
                 <ArrowUpRight className="w-4 h-4" />
-              </a>
+              </Link>
             </div>
 
           </div>

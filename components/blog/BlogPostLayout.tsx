@@ -104,7 +104,7 @@ export default function BlogPostLayout({ post, related }: BlogPostLayoutProps) {
             Shop Mindovo Games & Puzzles
           </h3>
           <p className="text-white/60 text-sm mb-7 max-w-md mx-auto">
-            Premium party games, card games, and jigsaw puzzles. Made in India. Available on Amazon India and mindovo.in.
+            Premium party games, card games, and jigsaw puzzles. Made in India. Available directly on mindovo.in.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a

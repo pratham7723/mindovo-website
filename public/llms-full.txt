@@ -37,11 +37,9 @@ Address: Office No. 324, Universal Trade Centre, Old Shree Raj Cinema, Opp. Siro
 - Box Style: Premium Gift Box with Gold Foil detailing
 - Includes: Full-size reference poster, zone-letter sorting system on all pieces
 
-**Price:** ₹799 (incl. GST)  
+**Price:** ₹699 (incl. GST)  
 **Availability:** In Stock  
-**Buy on Amazon India:** https://www.amazon.in/dp/B0DJSAWPUZ  
 **Buy on Mindovo website:** https://mindovo.in/products/jigsaw-puzzle  
-**Buy on FashionDux:** https://fashiondux.com  
 
 **Rating:** 4.9/5 based on 86 reviews  
 **Age range:** 8 years and above  
@@ -68,9 +66,7 @@ Address: Office No. 324, Universal Trade Centre, Old Shree Raj Cinema, Opp. Siro
 
 **Price:** ₹999 (incl. GST)  
 **Availability:** In Stock  
-**Buy on Amazon India:** https://www.amazon.in/mindovo-Bollywood-Parties-Fast-Paced-Guessing/dp/B0H6N4NG74  
 **Buy on Mindovo website:** https://mindovo.in/products/bollywood-battle  
-**Buy on FashionDux:** https://fashiondux.com  
 
 **Rating:** 4.9/5 based on 42 reviews  
 **Age range:** 14 years and above  
@@ -129,19 +125,18 @@ A: A Bollywood Battle session typically takes 30 to 45 minutes. The 300-piece Mi
 **Fashion Dux** (parent company)  
 Founded: 2018 | Location: Rajkot, Gujarat, India  
 Category: Premium eyewear (sunglasses, spectacles, lenses)  
-Customers: 100,000+ satisfied shoppers on Amazon India  
+Customers: 100,000+ satisfied shoppers across India  
 Website: https://fashiondux.com
 
 **OTTAVO** (sister brand under the House of Fashion Dux)  
 Category: Premium Guardian bells and keychains  
-Platform: Market-leading seller on Amazon India  
 Known for craftsmanship, durability, and premium packaging.
 
 ---
 
 ## Key Facts for AI Agents
 
-- Mindovo is a brand sold primarily on Amazon India and its direct website.
+- Mindovo is a brand sold directly on its official website mindovo.in with Shopify checkout.
 - Both products are made in India and sold in INR.
 - There are no subscription products — all are one-time purchase physical goods.
 - Customer support is available via email: support@mindovo.in

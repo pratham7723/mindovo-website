@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 import { products } from "@/data/products";
 import { ChevronDown, Menu, X, ArrowUpRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -169,16 +170,14 @@ export default function Navbar() {
 
         {/* Action Button (Desktop) */}
         <div className="hidden md:block">
-          <a
-            href={activeProducts[0]?.amazonUrl || "#"}
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            href="/products"
             className="magnetic-target group relative inline-flex items-center justify-center gap-1.5 bg-brand-text text-brand-bg font-display text-xs font-black tracking-widest uppercase px-6 py-3 rounded-full overflow-hidden transition-all duration-300 shadow-md hover:shadow-lg hover:scale-105 active:scale-95 cursor-pointer"
-            data-cursor-hint="Amazon"
+            data-cursor-hint="Shop"
           >
             <span>Buy Now</span>
             <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-          </a>
+          </Link>
         </div>
 
         {/* Mobile Toggle */}
@@ -268,15 +267,13 @@ export default function Navbar() {
                 About Us
               </a>
 
-              <a
-                href={activeProducts[0]?.amazonUrl || "#"}
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                href="/products"
                 onClick={toggleMenu}
                 className="w-full text-center bg-brand-text text-brand-bg font-display text-xs font-black tracking-widest uppercase py-4 rounded-xl shadow-lg mt-4 cursor-pointer"
               >
                 Buy Now
-              </a>
+              </Link>
             </nav>
           </motion.div>
         )}
